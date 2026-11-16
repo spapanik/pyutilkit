@@ -104,7 +104,7 @@ success.print()
 [licence_url]: https://pyutilkit.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/pyutilkit/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/pyutilkit
-[readthedocs_badge]: https://readthedocs.org/projects/pyutilkit/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/pyutilkit/badge/?version=latest
 [readthedocs_url]: https://pyutilkit.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/pyutilkit
 [pypi_url]: https://pypi.org/project/pyutilkit
