@@ -44,7 +44,7 @@ def handle_exceptions(
                 log_values = (
                     (
                         INGEST_ERROR,
-                        func.__name__,  # ty: ignore[unresolved-attribute]
+                        func.__name__,  # ty: ignore[missing-attribute]
                         exc.__class__.__name__,
                         args,
                         kwargs,
@@ -52,7 +52,7 @@ def handle_exceptions(
                     if log_args
                     else (
                         INGEST_ERROR_WITHOUT_ARGS,
-                        func.__name__,  # ty: ignore[unresolved-attribute]
+                        func.__name__,  # ty: ignore[missing-attribute]
                         exc.__class__.__name__,
                     )
                 )
